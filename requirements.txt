@@ -1,0 +1,14 @@
+# Core automation
+pyautogui>=0.9.54
+opencv-python>=4.8.0      # enables the confidence= parameter in PyAutoGUI
+pillow>=10.0.0            # screenshots + tray icon rendering
+
+# Hotkey, tray, and notifications
+keyboard>=0.13.5
+pystray>=0.19.4
+winotify>=1.1.0
+
+# Region-finder helper (src/region_finder.py)
+pynput>=1.7.6
+
+# Note: winsound (success beep) ships with the Python standard library on Windows.

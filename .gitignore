@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+
+# IDE / editor
+.vscode/
+.idea/
+
+# OS cruft
+Thumbs.db
+desktop.ini
